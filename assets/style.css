@@ -26,3 +26,5 @@ footer{border-top:1px solid var(--line);color:var(--quiet);font-size:14px;paddin
 footer .wrap{display:flex;gap:8px 24px;flex-wrap:wrap}
 table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
 .muted{color:var(--quiet);font-size:15px}
+.cta{display:inline-block;background:#1559b7;color:#fff!important;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:12px;margin:4px 12px 4px 0}
+.shots{display:flex;gap:16px;overflow-x:auto;padding:8px 0 16px;scroll-snap-type:x mandatory}.shots img{height:440px;width:auto;border-radius:18px;scroll-snap-align:start;flex:none}
