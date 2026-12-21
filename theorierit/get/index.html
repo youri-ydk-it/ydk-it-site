@@ -8,14 +8,12 @@
 <main><div class="wrap">
 
 <h1>Theorierit<span>.</span></h1>
-<p class="lead" id="msg">Theorierit openen…</p>
-<p class="btns"><a class="cta" id="ios" href="APPSTORE_URL">App Store</a><a class="cta" id="and" href="PLAY_URL">Google Play</a></p>
+<p class="lead" id="msg">Download Theorierit gratis in de App Store of Google Play.</p>
+<p class="btns"><a class="cta" id="ios" href="https://apps.apple.com/app/id6847037528">App Store</a><a class="cta" id="and" href="https://play.google.com/store/apps/details?id=nl.ydkit.theorierit">Google Play</a></p>
 <p><a href="../../theorierit/">Meer informatie</a></p>
 <script>
 (function(){
-  var ios = "APPSTORE_URL", and = "PLAY_URL", ua = navigator.userAgent || "";
-  var live = ios.indexOf("APPSTORE") < 0;
-  if (!live) { document.getElementById("msg").textContent = "Theorierit komt binnenkort in de App Store en Google Play."; document.querySelector(".btns").style.display = "none"; return; }
+  var ios = "https://apps.apple.com/app/id6847037528", and = "https://play.google.com/store/apps/details?id=nl.ydkit.theorierit", ua = navigator.userAgent || "";
   if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && "ontouchend" in document)) location.replace(ios);
   else if (/Android/.test(ua)) location.replace(and);
 })();
