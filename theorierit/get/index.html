@@ -9,13 +9,14 @@
 
 <h1>Theorierit<span>.</span></h1>
 <p class="lead" id="msg">Download Theorierit gratis in de App Store of Google Play.</p>
-<p class="btns"><a class="cta" id="ios" href="https://apps.apple.com/app/id6847037528">App Store</a><a class="cta" id="and" href="https://play.google.com/store/apps/details?id=nl.ydkit.theorierit">Google Play</a></p>
+<p class="btns"><a class="cta" id="ios" data-store="ios" href="https://apps.apple.com/app/id6847037528">App Store</a><a class="cta" id="and" data-store="play" href="https://play.google.com/store/apps/details?id=nl.ydkit.theorierit">Google Play</a></p>
 <p><a href="../../theorierit/">Meer informatie</a></p>
+<script src="../../assets/theorierit-links.js"></script>
 <script>
 (function(){
-  var ios = "https://apps.apple.com/app/id6847037528", and = "https://play.google.com/store/apps/details?id=nl.ydkit.theorierit", ua = navigator.userAgent || "";
-  if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && "ontouchend" in document)) location.replace(ios);
-  else if (/Android/.test(ua)) location.replace(and);
+  var l = window.theorieritStoreLinks, ua = navigator.userAgent || "";
+  if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && "ontouchend" in document)) location.replace(l.ios);
+  else if (/Android/.test(ua)) location.replace(l.play);
 })();
 </script>
 </div></main>
